@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns="http://schemas.microsoft.com/power-apps/2022/manifest" xmlns:dt="http://schemas.microsoft.com/power-apps/2022/manifest/types">
+  <properties>
+    <property name="solutionId" id="smith-solution" value="00000000-0000-0000-0000-000000000000" />
+    <property name="displayName" id="displayName" value="Agent Smith - AI Chat Component" />
+    <property name="description" id="description" value="Agent Smith PCF component with AI chat, sentiment analysis, and perspective badges for Dynamics 365 and Power Pages" />
+    <property name="namespace" id="namespace" value="Smith.PCF" />
+    <property name="version" id="version" value="1.0.0.0" />
+    <property name="schemaVersion" id="schemaVersion" value="2" />
+    <property name="author" id="author" value="Agent Smith Component Team" />
+  </properties>
+
+  <feature-usage>
+    <uses-feature name="Web API" required="true" />
+    <uses-feature name="Device.captureAudio" required="false" />
+  </feature-usage>
+
+  <requires-prefixes>
+    <requires-prefix name="ts" />
+  </requires-prefixes>
+
+  <runtime>
+    <uses-feature name="iframe" required="true" />
+  </runtime>
+
+  <control namespace="Smith.PCF" constructor="Smith" version="1.0.0.0" display-name-key="Agent Smith" description-key="AI Chat Component with Sentiment Analysis" control-type="standard" preview-image-url="">
+    <type-group name="numbers">
+      <type>Whole.None</type>
+      <type>Currency</type>
+      <type>FP</type>
+      <type>Decimal</type>
+    </type-group>
+
+    <type-group name="strings">
+      <type>SingleLine.Text</type>
+      <type>Multiple</type>
+    </type-group>
+
+    <property name="sentimentValue" display-name-key="Sentiment Value" description-key="The sentiment value (0-100)" of-type="numbers" usage="bound" required="false" />
+    
+    <property name="selectedBadges" display-name-key="Selected Badges" description-key="JSON string of selected badges" of-type="strings" usage="bound" required="false" />
+    
+    <property name="chatHistory" display-name-key="Chat History" description-key="JSON string of chat messages" of-type="strings" usage="bound" required="false" />
+
+    <resources>
+      <code path="smith.bundle.js" type="js" />
+      <css path="smith.css" type="css" />
+    </resources>
+  </control>
+</manifest>

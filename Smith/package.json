@@ -1,0 +1,43 @@
+{
+  "name": "agent-smith-pcf-component",
+  "version": "1.0.0",
+  "description": "Agent Smith PCF component with AI chat, sentiment analysis gauge, and perspective badges",
+  "main": "dist/smith.bundle.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "webpack --mode production",
+    "dev": "webpack --mode development --watch",
+    "start": "webpack serve --mode development",
+    "lint": "echo \"No linter configured yet\"",
+    "test": "echo \"No tests configured yet\""
+  },
+  "keywords": [
+    "pcf",
+    "power-apps",
+    "dynamics",
+    "power-pages",
+    "chat",
+    "ai",
+    "react",
+    "typescript"
+  ],
+  "author": "Agent Smith Component Team",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "axios": "^1.14.0",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.2",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "css-loader": "^7.1.4",
+    "style-loader": "^4.0.0",
+    "ts-loader": "^9.5.7",
+    "typescript": "^6.0.2",
+    "webpack": "^5.105.4",
+    "webpack-cli": "^7.0.2"
+  }
+}
